@@ -1,0 +1,57 @@
+# ---> RAD Studio
+
+# Ignoring temporary and build files
+*.exe
+*.scr
+*.dcu
+*.ddp
+*.ppu
+*.o
+*.~*
+*.log
+*.dsk
+*.dof
+*.bk?
+*.mps
+*.rst
+*.map
+*.rsm
+*.drc
+*.vrc
+*.local
+
+# Ignoring configuration and cache files
+*.bak
+*.identcache
+*.otares
+*.tvsconfig
+*.stat
+*.~dbg
+*.spider
+
+# Ignoring C++ Builder files
+*.obj
+*.obj-*
+*.rsp
+*.#00
+*.pch
+*.tds
+*.ilc
+*.ild
+*.ilf
+*.ils
+*.pdi
+*.vlb
+
+# Ignoring directories related to debugging and platforms
+Win32/
+Win64/
+Win64x/
+Debug/
+Release/
+Debug_Build/
+Release_Build/
+__history/
+__recovery/
+__astcache/
+staticobjs/
