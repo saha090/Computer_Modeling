@@ -1,3 +1,0 @@
-git add .
-git commit -m "Добавление файлов проекта"
-git push origin main
